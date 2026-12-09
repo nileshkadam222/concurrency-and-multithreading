@@ -1,0 +1,9 @@
+com\example\inventory\entity\Product.class
+com\example\inventory\controller\ProductController.class
+com\example\inventory\service\InventoryService.class
+com\example\inventory\exception\InsufficientStockException.class
+com\example\inventory\exception\ProductNotFoundException.class
+com\example\inventory\repository\ProductRepository.class
+com\example\inventory\exception\InvalidQuantityException.class
+com\example\inventory\InventoryConcurrencyLabApplication.class
+com\example\inventory\exception\GlobalExceptionHandler.class
